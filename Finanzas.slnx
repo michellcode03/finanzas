@@ -1,0 +1,16 @@
+<Solution>
+  <Project Path="MiBolsillo.Application/MiBolsillo.Application.csproj" />
+  <Project Path="MiBolsillo.Domain/MiBolsillo.Domain.csproj" />
+  <Project Path="MiBolsillo.Infrastructure/MiBolsillo.Infrastructure.csproj" />
+  <Project Path="MiBolsillo.Web/MiBolsillo.Web.csproj" />
+
+
+   <!-- Capa de dominio
+ //luego de crear la solución, se deben agregar los proyectos a la misma. Esto se puede hacer mediante el comando `dotnet sln add <ruta_del_proyecto>`. Por ejemplo:
+//dotnet sln Finanzas.slnx add MiBolsillo.Application/MiBolsillo.Application.csproj 
+//dotnet sln Finanzas.slnx add MiBolsillo.Domain/MiBolsillo.Domain.csproj
+//dotnet sln Finanzas.slnx add MiBolsillo.Infrastructure/MiBolsillo.Infrastructure.csproj
+//dotnet sln Finanzas.slnx add MiBolsillo.Web/MiB
+    -->
+</Solution>
+
